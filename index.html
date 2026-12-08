@@ -22,22 +22,71 @@ summary::-webkit-details-marker{display:none}
 .faq .faq-sign::after{content:"+"}
 .faq[open] .faq-sign::after{content:"\2212"}
 html{scroll-behavior:smooth}
+.nav-mobile,.footer-mobile{display:none}
+.menu-panel{display:none}
+.nav-mobile.open .menu-panel{display:flex}
+.nav-mobile .ic-close{display:none}
+.nav-mobile.open .ic-close{display:block}
+.nav-mobile.open .ic-open{display:none}
 @media (max-width:760px){
+  .page{background:radial-gradient(520px 440px at 0% 4%, rgba(227,169,143,0.34), rgba(196,108,92,0.14) 35%, transparent 70%), radial-gradient(480px 480px at 100% 16%, rgba(76, 10, 16,0.85), transparent 70%), radial-gradient(520px 440px at 100% 29%, rgba(227,169,143,0.29), rgba(196,108,92,0.12) 35%, transparent 70%), radial-gradient(520px 420px at 0% 41%, rgba(112, 20, 28,0.35), transparent 70%), radial-gradient(520px 440px at 0% 53%, rgba(227,169,143,0.31), rgba(196,108,92,0.13) 35%, transparent 70%), radial-gradient(480px 480px at 100% 65%, rgba(76, 10, 16,0.85), transparent 70%), radial-gradient(520px 440px at 100% 77%, rgba(227,169,143,0.29), rgba(196,108,92,0.12) 35%, transparent 70%), radial-gradient(520px 420px at 0% 88%, rgba(112, 20, 28,0.35), transparent 70%), radial-gradient(520px 440px at 100% 99%, rgba(227,169,143,0.31), rgba(196,108,92,0.13) 35%, transparent 70%), radial-gradient(480px 480px at 0% 100%, rgba(76, 10, 16,0.85), transparent 70%), #17090B !important}
+  .nav-desktop,.footer-desktop{display:none !important}
+  .nav-mobile{display:block}
+  .footer-mobile{display:flex}
   img{max-width:100% !important;height:auto !important}
-  .duda-photo{width:100% !important;height:auto !important;padding:0 !important}
-  .duda-photo img{position:static !important;width:100% !important;height:480px !important;object-fit:cover}
-  [style*="width: 392px"]{width:auto !important}
-  h1,h2{width:auto !important}
-  [style*="padding: 22px 0"]{flex-wrap:wrap !important;row-gap:6px}
-  [style*="padding: 22px 0"] > p:last-child{flex:1 1 100% !important;padding-left:60px;box-sizing:border-box}
+  .duda-photo{width:100% !important;height:440px !important;padding:0 !important;overflow:hidden;border-radius:4px}
+  .duda-photo img{position:static !important;width:100% !important;height:100% !important;object-fit:cover;object-position:50% 15% !important}
+  [style*="width: 392px"],[style*="width: 340px"],[style*="width: 850px"],[style*="width: 671px"],[style*="width: 1130px"]{width:auto !important}
+  h1{font-size:44px !important;width:auto !important}
+  h2{font-size:32px !important;width:auto !important}
+  #reservar h2{font-size:36px !important}
+  #duvidas h2{font-size:30px !important}
+  h3[style*="Bodoni"]{font-size:24px !important}
+  [style*="font-size: 19px"]{font-size:17px !important}
+  [style*="font-size: 18px; line-height: 1.6"],[style*="font-size: 17px"]{font-size:16px !important;line-height:1.6 !important}
+  [style*="font-size: 13px; letter-spacing: 0.18em"]{font-size:12px !important;letter-spacing:0.16em !important}
+  [style*="font-size: 40px"]{font-size:32px !important}
+  [style*="font-size: 52px"]{font-size:40px !important}
+  [style*="font-style: italic; font-size: 24px; line-height: 1.4"]{font-size:20px !important;line-height:1.45 !important}
+  .faq-btn{font-size:16px !important;padding:20px 0 !important}
+  [style*="padding: 96px 24px"]{padding:64px 20px !important}
+  [style*="padding: 112px 24px"]{padding:72px 20px !important}
+  [style*="padding: 64px 24px 96px"]{padding:32px 20px 56px !important}
+  [style*="padding: 72px 0 32px"]{padding:48px 0 20px !important}
+  [style*="gap: 56px"],[style*="gap: 48px"]{gap:32px !important}
+  [style*="flex: 1 1"]{flex-basis:100% !important}
+  [style*="gap: 14px"][style*="flex-wrap: wrap"]{flex-direction:column !important;gap:12px !important}
+  header .cta,section .cta{display:flex !important;justify-content:center !important;width:100% !important;box-sizing:border-box;padding-left:24px !important;padding-right:24px !important}
+  #reservar a.cta{font-size:16px !important}
+  [style*="gap: 14px"][style*="flex-wrap: wrap"] > a{display:flex !important;justify-content:center !important;width:100% !important;box-sizing:border-box}
+  [style*="padding: 12px 22px"]{padding:10px 16px !important;font-size:14px !important}
+  [style*="padding: 40px"]{padding:28px 22px !important}
+  [style*="padding: 22px 0"]{flex-wrap:wrap !important;column-gap:14px !important;row-gap:6px}
+  [style*="padding: 22px 0"] > p:first-of-type{min-width:0 !important}
+  [style*="padding: 22px 0"] > p:last-child{flex:1 1 100% !important;padding-left:58px;box-sizing:border-box;font-size:15px !important}
 }
 </style>
 </head>
 <body>
-<div style="position: relative; overflow: hidden; background: radial-gradient(1000px 820px at 0% 4%, rgba(227,169,143,0.34), rgba(196,108,92,0.14) 35%, transparent 70%), radial-gradient(900px 900px at 100% 16%, rgba(76, 10, 16,0.85), transparent 70%), radial-gradient(1000px 820px at 100% 29%, rgba(227,169,143,0.29), rgba(196,108,92,0.12) 35%, transparent 70%), radial-gradient(1000px 800px at 0% 41%, rgba(112, 20, 28,0.35), transparent 70%), radial-gradient(1000px 820px at 0% 53%, rgba(227,169,143,0.31), rgba(196,108,92,0.13) 35%, transparent 70%), radial-gradient(900px 900px at 100% 65%, rgba(76, 10, 16,0.85), transparent 70%), radial-gradient(1000px 820px at 100% 77%, rgba(227,169,143,0.29), rgba(196,108,92,0.12) 35%, transparent 70%), radial-gradient(1000px 800px at 0% 88%, rgba(112, 20, 28,0.35), transparent 70%), radial-gradient(1000px 820px at 100% 99%, rgba(227,169,143,0.31), rgba(196,108,92,0.13) 35%, transparent 70%), radial-gradient(900px 900px at 0% 100%, rgba(76, 10, 16,0.85), transparent 70%), #17090B; color: #F4ECE6; font-family: Manrope, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<div class="page" style="position: relative; overflow: hidden; background: radial-gradient(1000px 820px at 0% 4%, rgba(227,169,143,0.34), rgba(196,108,92,0.14) 35%, transparent 70%), radial-gradient(900px 900px at 100% 16%, rgba(76, 10, 16,0.85), transparent 70%), radial-gradient(1000px 820px at 100% 29%, rgba(227,169,143,0.29), rgba(196,108,92,0.12) 35%, transparent 70%), radial-gradient(1000px 800px at 0% 41%, rgba(112, 20, 28,0.35), transparent 70%), radial-gradient(1000px 820px at 0% 53%, rgba(227,169,143,0.31), rgba(196,108,92,0.13) 35%, transparent 70%), radial-gradient(900px 900px at 100% 65%, rgba(76, 10, 16,0.85), transparent 70%), radial-gradient(1000px 820px at 100% 77%, rgba(227,169,143,0.29), rgba(196,108,92,0.12) 35%, transparent 70%), radial-gradient(1000px 800px at 0% 88%, rgba(112, 20, 28,0.35), transparent 70%), radial-gradient(1000px 820px at 100% 99%, rgba(227,169,143,0.31), rgba(196,108,92,0.13) 35%, transparent 70%), radial-gradient(900px 900px at 0% 100%, rgba(76, 10, 16,0.85), transparent 70%), #17090B; color: #F4ECE6; font-family: Manrope, system-ui, sans-serif; width: 100%; box-sizing: border-box">
 
   <div class="vela" style="position: relative; overflow: hidden; background: transparent">
-  <nav style="position: relative; z-index: 2; max-width: 1200px; width: calc(100% - 48px); margin: 20px auto 0; padding: 14px 16px 14px 28px; border-radius: 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; background: rgba(12, 5, 6, 0.55); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border: 1px solid rgba(244, 236, 230, 0.10); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(244, 236, 230, 0.06)">
+  <nav class="nav-mobile" aria-label="Menu" style="position: relative; z-index: 5; margin: 12px 12px 0; border-radius: 20px; box-sizing: border-box; background: rgba(12, 5, 6, 0.62); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border: 1px solid rgba(244, 236, 230, 0.10); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(244, 236, 230, 0.06)">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 18px; min-height: 60px; box-sizing: border-box">
+      <a href="#topo" style="text-decoration: none; color: #F4ECE6; font-family: 'Bodoni Moda', serif; font-size: 18px; line-height: 1.1">Private Heels <span style="font-style: italic; color: #E3A98F">Experience</span></a>
+      <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile" style="flex: none; width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(244, 236, 230, 0.16); background: rgba(244, 236, 230, 0.04); color: #F4ECE6; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+        <svg class="ic-open" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECE6" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        <svg class="ic-close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECE6" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div id="menu-mobile" class="menu-panel" style="flex-direction: column; padding: 4px 18px 18px; border-top: 1px solid rgba(244, 236, 230, 0.08)">
+      <a href="#como-funciona" style="color: #F4ECE6; text-decoration: none; font-size: 16px; padding: 14px 0; border-bottom: 1px solid rgba(244, 236, 230, 0.08)">Como funciona</a>
+      <a href="#investimento" style="color: #F4ECE6; text-decoration: none; font-size: 16px; padding: 14px 0; border-bottom: 1px solid rgba(244, 236, 230, 0.08)">Investimento</a>
+      <a href="#duvidas" style="color: #F4ECE6; text-decoration: none; font-size: 16px; padding: 14px 0">Dúvidas</a>
+      <a class="cta" href="#reservar" style="margin-top: 10px; background: #E3A98F; color: #17090B; text-decoration: none; font-weight: 700; font-size: 16px; border-radius: 999px; min-height: 50px; display: flex; align-items: center; justify-content: center">Quero ser anfitriã</a>
+    </div>
+  </nav>
+  <nav class="nav-desktop" style="position: relative; z-index: 2; max-width: 1200px; width: calc(100% - 48px); margin: 20px auto 0; padding: 14px 16px 14px 28px; border-radius: 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; background: rgba(12, 5, 6, 0.55); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border: 1px solid rgba(244, 236, 230, 0.10); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(244, 236, 230, 0.06)">
     <a href="#topo" style="text-decoration: none; color: #F4ECE6; font-family: 'Bodoni Moda', serif; font-size: 22px">Private Heels <span style="font-style: italic; color: #E3A98F">Experience</span></a>
     <div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px">
       <a href="#como-funciona" style="color: #D9CBC4; text-decoration: none">Como funciona</a>
@@ -229,13 +278,24 @@ html{scroll-behavior:smooth}
   </section>
 
   <div class="vela" style="position: relative; overflow: hidden; padding: 72px 0 32px; background: transparent">
-  <footer style="position: relative; max-width: 1200px; width: calc(100% - 48px); margin: 0 auto; padding: 28px 32px; border-radius: 28px; background: rgba(12, 5, 6, 0.55); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border: 1px solid rgba(244, 236, 230, 0.10); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(244, 236, 230, 0.06); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #B9A9A3">
+  <footer class="footer-desktop" style="position: relative; max-width: 1200px; width: calc(100% - 48px); margin: 0 auto; padding: 28px 32px; border-radius: 28px; background: rgba(12, 5, 6, 0.55); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border: 1px solid rgba(244, 236, 230, 0.10); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(244, 236, 230, 0.06); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #B9A9A3">
     <p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 18px; color: #F4ECE6">Private Heels <span style="font-style: italic; color: #E3A98F">Experience</span></p>
     <p style="margin: 0; text-align: end">Uma experiência criada por Duda Rodrigues&nbsp;<br>@heels.class</p>
+  </footer>
+  <footer class="footer-mobile" style="position: relative; margin: 0 16px; padding: 28px 24px; border-radius: 20px; box-sizing: border-box; background: rgba(12, 5, 6, 0.62); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border: 1px solid rgba(244, 236, 230, 0.10); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(244, 236, 230, 0.06); flex-direction: column; align-items: center; gap: 14px; text-align: center; font-size: 14px; color: #B9A9A3">
+    <p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 20px; color: #F4ECE6">Private Heels <span style="font-style: italic; color: #E3A98F">Experience</span></p>
+    <p style="margin: 0; line-height: 1.6">Uma experiência criada por Duda Rodrigues</p>
+    <a href="#" style="display: inline-flex; align-items: center; gap: 8px; color: #F4ECE6; text-decoration: none; border: 1px solid rgba(244, 236, 230, 0.16); border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E3A98F" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#E3A98F" stroke="none"></circle></svg>@heels.class</a>
   </footer>
   </div>
 
   
 </div>
+<script>
+(function(){var n=document.querySelector('.nav-mobile'),b=n&&n.querySelector('.menu-toggle');if(!b)return;
+function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');}
+b.addEventListener('click',function(){set(!n.classList.contains('open'))});
+n.querySelectorAll('.menu-panel a').forEach(function(a){a.addEventListener('click',function(){set(false)})});})();
+</script>
 </body>
 </html>
